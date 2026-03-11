@@ -67,19 +67,7 @@ These metrics measure the difference between predicted fares and actual fares.
 - Seaborn
 - Streamlit
 
----
 
-## Running the Project
-
-Install dependencies
-
-pip install -r requirements.txt
-
-Run the application
-
-streamlit run app.py
-
----
 
 ## Project Structure
 
@@ -95,5 +83,6 @@ README.md
 
 ## Conclusion
 This project demonstrates how machine learning can be used to estimate Uber taxi fares based on trip details. Linear Regression provides a simple and interpretable baseline model for fare prediction.
+
 
 Future improvements may include using more advanced algorithms such as Random Forest or XGBoost to improve prediction accuracy.
